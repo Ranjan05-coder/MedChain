@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retailer | MedChain</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="retailer-page">
+  <a href="index.html" class="back-button">&larr; Back</a>
+  <div class="container">
+    <h1>Retailer Dashboard</h1>
+    <p>Register as Retailer and manage medicines</p>
+    <button onclick="registerAsRetailer()">Register</button>
+    
+    <h3>Available Medicines to Buy</h3>
+    <div id="retailerAvailableMedicines"></div>
+
+
+    <h2>Buy Medicine from Distributor</h2>
+    <input type="text" id="buyRetailerId" placeholder="Medicine ID">
+    <button onclick="buyFromDistributor()">Buy</button>
+
+    <h2>Ship Medicine to User</h2>
+    <input type="text" id="shipRetailerId" placeholder="Medicine ID">
+    <input type="text" id="customerAddress" placeholder="Customer Address">
+    <button onclick="shipToUser()">Ship</button>
+
+    <h2>Check Medicine History</h2>
+    <input type="text" id="getHistoryId" placeholder="Medicine ID">
+    <button onclick="getMedicineHistory()">Get History</button>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.7.0/dist/web3.min.js"></script>
+  <script src="abi.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

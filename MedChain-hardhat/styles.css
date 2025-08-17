@@ -1,0 +1,100 @@
+/* Reset & Body Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+}
+
+/* Backgrounds for each role */
+body.index-page {
+  background-image: url("image/wallpaper medchain.jpg");
+}
+body.manufacturer-page {
+  background-image: url("image/manufacturer medchain.jpg");
+}
+body.distributor-page {
+  background-image: url("image/Distributors medchain.jpg");
+}
+body.retailer-page {
+  background-image: url("image/retailer medchain.jpg");
+}
+body.user-page {
+  background-image: url("image/user medchain.jpg");
+}
+
+/* Centered Card Container */
+.container {
+  max-width: 450px;
+  margin: 80px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  color: #4da9cd;
+  text-align: center;
+}
+
+/* Form Elements */
+input[type="text"],
+input[type="number"] {
+  padding: 10px;
+  margin: 8px 0;
+  width: 90%;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin: 8px 0;
+  background-color: #37c9f1;
+  color: rgb(230, 224, 224);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Back Button */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: rgb(159, 126, 126);
+  font-size: 18px;
+}
+
+/* ✅ Optional: Style for listed medicines */
+#manufacturerMedicineList div,
+#distributorAvailableMedicines div,
+#retailerAvailableMedicines div,
+#userAvailableMedicines div {
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* ✅ Optional: Section headings */
+h3 {
+  margin-top: 20px;
+  color: #333;
+}

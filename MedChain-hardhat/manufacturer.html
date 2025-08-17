@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manufacturer | MedChain</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="manufacturer-page">
+  <a href="index.html" class="back-button">&larr; Back</a>
+  <div class="container">
+    <h1>Manufacturer Dashboard</h1>
+    <p>Register and Add Medicines</p>
+    <button onclick="registerManufacturer()">Register as Manufacturer</button>
+    <input type="text" id="medicineName" placeholder="Medicine Name">
+    <input type="text" id="batchNo" placeholder="Batch No">
+    <button onclick="createMedicine()">Add Medicine</button>
+
+    <h3>All Medicines (Created by You)</h3>
+    <div id="manufacturerMedicineList"></div>
+
+
+    <h2>Ship Medicine to Distributor</h2>
+    <input type="text" id="shipMedicineId" placeholder="Medicine ID to Ship">
+    <input type="text" id="distributorAddress" placeholder="Distributor Address">
+    <button onclick="shipToDistributor()">Ship to Distributor</button>
+
+    <h2>Check Medicine History</h2>
+    <input type="text" id="getHistoryId" placeholder="Medicine ID">
+    <button onclick="getMedicineHistory()">Get History</button>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.7.0/dist/web3.min.js"></script>
+  <script src="abi.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
